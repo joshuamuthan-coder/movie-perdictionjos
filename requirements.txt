@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+plotly
+joblib
+xgboost
+scikit-learn
+openpyxl
+supabase
+python-dotenv
